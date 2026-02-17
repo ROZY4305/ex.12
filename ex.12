@@ -1,0 +1,10 @@
+print("NAME:SHAIKH ROZYBUSHRA UIN:251A006")
+print("DATE:17-2-26")
+file=open("ROZYBUSHRA.txt","r")
+content=file.read().split()
+print(content)
+n=int(input("ENTER THE WORD LENGTH:"))
+for i in content:
+    if len(i)==n:
+        print(i)
+file.close()
